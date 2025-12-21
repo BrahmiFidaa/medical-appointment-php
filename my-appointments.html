@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Rendez-vous - MediBook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>MediBook</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="appointment.html">Prendre Rendez-vous</a></li>
+                    <li><a href="my-appointments.html" class="active">Mes Rendez-vous</a></li>
+                    <li><a href="admin.html">Espace Médecin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Mes Rendez-vous</h2>
+        
+        <div class="appointments-list">
+            <!-- Sample appointment - will be populated by JS -->
+            <div class="appointment-card">
+                <h3>Dr. Dupont - Cardiologue</h3>
+                <p><strong>Date:</strong> 15 juin 2023</p>
+                <p><strong>Heure:</strong> 14:30</p>
+                <p><strong>Statut:</strong> Confirmé</p>
+                <button class="btn cancel-btn">Annuler</button>
+            </div>
+            
+            <!-- Empty state -->
+            <div id="no-appointments" class="hidden">
+                <p>Vous n'avez aucun rendez-vous programmé.</p>
+                <a href="appointment.html" class="btn">Prendre un rendez-vous</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 MediBook. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

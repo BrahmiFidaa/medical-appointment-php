@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Médecin - MediBook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>MediBook</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="appointment.html">Prendre Rendez-vous</a></li>
+                    <li><a href="my-appointments.html">Mes Rendez-vous</a></li>
+                    <li><a href="admin.html" class="active">Espace Médecin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Espace Médecin</h2>
+        
+        <div class="admin-actions">
+            <button id="view-appointments" class="btn">Voir mes rendez-vous</button>
+            <button id="manage-availability" class="btn">Gérer mes disponibilités</button>
+        </div>
+
+        <section id="appointments-section" class="hidden">
+            <h3>Mes rendez-vous à venir</h3>
+            <table id="appointments-table">
+                <thead>
+                    <tr>
+                        <th>Patient</th>
+                        <th>Date</th>
+                        <th>Heure</th>
+                        <th>Téléphone</th>
+                        <th>Statut</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Will be populated by JS -->
+                </tbody>
+            </table>
+        </section>
+
+        <section id="availability-section" class="hidden">
+            <h3>Gérer mes disponibilités</h3>
+            <form id="availability-form">
+                <div class="form-group">
+                    <label for="available-date">Date:</label>
+                    <input type="date" id="available-date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Heures disponibles:</label>
+                    <div class="time-slots">
+                        <!-- Will be populated by JS -->
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn">Enregistrer les disponibilités</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 MediBook. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>
