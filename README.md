@@ -5,14 +5,6 @@ A web application that lets patients book medical appointments online and gives 
 This project was built as a learning project to practice backend fundamentals: server-side PHP, MySQL database design, and connecting a frontend to a PHP API without a framework.
 
 
-📸 Screenshots
-
-
-Add 2–3 screenshots here (booking page, admin dashboard, my-appointments page). This is the first thing recruiters look at.
-
-
-
-
 ✨ Features
 
 
